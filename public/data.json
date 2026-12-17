@@ -1,7 +1,7 @@
 [
   {
     "groupName": "⭐ Проверенные",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "Working VLESS Reality",
@@ -17,22 +17,27 @@
   },
   {
     "groupName": "F0rc3Run",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "Proxies",
         "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt",
-        "servers": 461
+        "servers": 476
+      },
+      {
+        "protocol": "VLESS",
+        "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt",
+        "servers": 1
       },
       {
         "protocol": "VMess",
         "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vmess.txt",
-        "servers": 178
+        "servers": 175
       },
       {
         "protocol": "Shadowsocks",
         "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/shadowsocks.txt",
-        "servers": 283
+        "servers": 300
       },
       {
         "protocol": "Telegram",
@@ -43,33 +48,33 @@
   },
   {
     "groupName": "mheidari98",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "VLESS",
         "url": "https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vless",
-        "servers": 8220
+        "servers": 8037
       },
       {
         "protocol": "VMess",
         "url": "https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vmess",
-        "servers": 3920
+        "servers": 4005
       },
       {
         "protocol": "Trojan",
         "url": "https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/trojan",
-        "servers": 1245
+        "servers": 1246
       },
       {
         "protocol": "Shadowsocks",
         "url": "https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/ss",
-        "servers": 774
+        "servers": 750
       }
     ]
   },
   {
     "groupName": "shabane",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "VLESS",
@@ -95,49 +100,54 @@
   },
   {
     "groupName": "MhdiTaheri",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "VLESS",
         "url": "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/vless",
-        "servers": 612
+        "servers": 619
       },
       {
         "protocol": "VMess",
         "url": "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/vmess",
-        "servers": 248
+        "servers": 233
       },
       {
         "protocol": "Trojan",
         "url": "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/trojan",
-        "servers": 31
+        "servers": 30
       },
       {
         "protocol": "Shadowsocks",
         "url": "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/ss",
-        "servers": 1167
+        "servers": 1151
       }
     ]
   },
   {
     "groupName": "wuqb2i4f",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
+      {
+        "protocol": "Trojan",
+        "url": "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-protocol-tr",
+        "servers": 1
+      },
       {
         "protocol": "VLESS",
         "url": "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-protocol-vl",
-        "servers": 89
+        "servers": 106
       },
       {
         "protocol": "VMess",
         "url": "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-protocol-vm",
-        "servers": 273
+        "servers": 271
       }
     ]
   },
   {
     "groupName": "mahdibland",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "VMess",
@@ -163,12 +173,12 @@
   },
   {
     "groupName": "roosterkid",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "HTTPS",
         "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/HTTPS_RAW.txt",
-        "servers": 114
+        "servers": 78
       },
       {
         "protocol": "SOCKS4",
@@ -178,7 +188,7 @@
       {
         "protocol": "SOCKS5",
         "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/SOCKS5_RAW.txt",
-        "servers": 4
+        "servers": 3
       },
       {
         "protocol": "V2Ray",
@@ -189,12 +199,12 @@
   },
   {
     "groupName": "group-mixed",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "subscriptions": [
       {
         "protocol": "LalatinaHub",
         "url": "https://raw.githubusercontent.com/LalatinaHub/Mineral/refs/heads/master/result/nodes",
-        "servers": 18876
+        "servers": 18488
       },
       {
         "protocol": "istanbulsydneyhotel",
@@ -204,7 +214,7 @@
       {
         "protocol": "acymz",
         "url": "https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt",
-        "servers": 467
+        "servers": 461
       },
       {
         "protocol": "AzadNetCH",
